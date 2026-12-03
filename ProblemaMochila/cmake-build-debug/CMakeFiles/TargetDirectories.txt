@@ -1,0 +1,3 @@
+C:/C#/AlgortimosAvanzados/ProblemaMochila/cmake-build-debug/CMakeFiles/ProblemaMochila.dir
+C:/C#/AlgortimosAvanzados/ProblemaMochila/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/C#/AlgortimosAvanzados/ProblemaMochila/cmake-build-debug/CMakeFiles/rebuild_cache.dir
