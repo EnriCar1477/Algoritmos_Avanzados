@@ -1,0 +1,3 @@
+C:/C#/AlgortimosAvanzados/Backtracking/cmake-build-debug/CMakeFiles/Backtracking.dir
+C:/C#/AlgortimosAvanzados/Backtracking/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/C#/AlgortimosAvanzados/Backtracking/cmake-build-debug/CMakeFiles/rebuild_cache.dir

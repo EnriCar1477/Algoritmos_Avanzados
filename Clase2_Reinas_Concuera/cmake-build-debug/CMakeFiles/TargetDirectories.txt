@@ -1,0 +1,3 @@
+C:/C#/AlgortimosAvanzados/Clase2_Reinas_Concuera/cmake-build-debug/CMakeFiles/Clase2_Reinas_Concuera.dir
+C:/C#/AlgortimosAvanzados/Clase2_Reinas_Concuera/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/C#/AlgortimosAvanzados/Clase2_Reinas_Concuera/cmake-build-debug/CMakeFiles/rebuild_cache.dir
