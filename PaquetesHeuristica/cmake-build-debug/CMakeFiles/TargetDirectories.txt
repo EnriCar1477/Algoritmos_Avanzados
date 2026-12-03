@@ -1,0 +1,3 @@
+C:/C#/AlgortimosAvanzados/PaquetesHeuristica/cmake-build-debug/CMakeFiles/PaquetesHeuristica.dir
+C:/C#/AlgortimosAvanzados/PaquetesHeuristica/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/C#/AlgortimosAvanzados/PaquetesHeuristica/cmake-build-debug/CMakeFiles/rebuild_cache.dir

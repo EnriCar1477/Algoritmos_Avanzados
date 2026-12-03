@@ -1,0 +1,3 @@
+C:/C#/AlgortimosAvanzados/CiudadesHeuristica/cmake-build-debug/CMakeFiles/CiudadesHeuristica.dir
+C:/C#/AlgortimosAvanzados/CiudadesHeuristica/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/C#/AlgortimosAvanzados/CiudadesHeuristica/cmake-build-debug/CMakeFiles/rebuild_cache.dir
