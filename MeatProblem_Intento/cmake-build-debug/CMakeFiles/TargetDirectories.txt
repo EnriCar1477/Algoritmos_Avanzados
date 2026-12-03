@@ -1,0 +1,3 @@
+C:/C#/AlgortimosAvanzados/MeatProblem_Intento/cmake-build-debug/CMakeFiles/MeatProblem_Intento.dir
+C:/C#/AlgortimosAvanzados/MeatProblem_Intento/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/C#/AlgortimosAvanzados/MeatProblem_Intento/cmake-build-debug/CMakeFiles/rebuild_cache.dir
