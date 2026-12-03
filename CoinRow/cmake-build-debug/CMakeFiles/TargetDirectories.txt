@@ -1,0 +1,3 @@
+C:/C#/AlgortimosAvanzados/CoinRow/cmake-build-debug/CMakeFiles/CoinRow.dir
+C:/C#/AlgortimosAvanzados/CoinRow/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/C#/AlgortimosAvanzados/CoinRow/cmake-build-debug/CMakeFiles/rebuild_cache.dir
